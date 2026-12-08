@@ -10,10 +10,18 @@
 
 ## Stack
 <p align="center">
-<img src="https://skillicons.dev/icons?i=flutter,dart,nodejs,express,mongodb,react,nextjs,git&theme=dark" alt="Stack">
+<img src="https://skillicons.dev/icons?i=flutter,dart,nodejs,express,mongodb,react,nextjs,aws,androidstudio,git&theme=dark" alt="Stack">
 </p>
 
-Also: Socket.IO, Razorpay, WhatsApp and AI integrations
+Also: Google Play Console, Socket.IO, Razorpay, WhatsApp and AI integrations
+
+## Shipped
+### BattleNix: esports tournament app (client project)
+Built for a client, live on Google Play.
+
+[![Google Play](https://img.shields.io/badge/Google_Play-Download-3DDC84?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.battlenix.esports)
+[![Website](https://img.shields.io/badge/Website-battlenix.in-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://battlenix.in)
+[![Web repo](https://img.shields.io/badge/GitHub-Web_repo-181717?style=for-the-badge&logo=github)](https://github.com/rakeshsharma2006/battlenix-web-)
 
 ## Building
 | Project | What it is |
