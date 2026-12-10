@@ -4,6 +4,8 @@
 <img src="https://readme-typing-svg.demolab.com?color=A78BFA&center=true&vCenter=true&width=700&lines=Flutter+apps+for+Android+and+iOS;Node.js+backends+with+MongoDB;React+and+Next.js+web+apps;Open+to+freelance+projects" alt="What I do">
 </p>
 
+<img src="assets/stats.svg" width="100%" alt="By the numbers">
+
 ## About
 - 2nd-year B.Tech, AI and Data Science, JECRC Jaipur
 - Freelance full-stack developer, building my own SaaS products
@@ -14,6 +16,16 @@
 </p>
 
 Also: Google Play Console, Socket.IO, Razorpay, WhatsApp and AI integrations
+
+## Achievements
+- 📱 Shipped a client app live on **Google Play** (BattleNix, 5.0 rating)
+- 🌐 Built the full stack: Flutter app, Node.js API, Next.js admin, website
+- 🚀 Building **LeadGuard**, my own SaaS
+- 🎓 Doing it all in 2nd year of B.Tech
+
+<p align="center">
+<img src="https://github-profile-trophy.vercel.app/?username=rakeshsharma2006&theme=onedark&no-frame=true&no-bg=true&margin-w=10&row=1" alt="Trophies">
+</p>
 
 ## Shipped
 ### BattleNix: esports tournament app (client project)
@@ -27,6 +39,9 @@ Built for a client, live on Google Play.
 | Project | What it is |
 |---|---|
 | **LeadGuard** | WhatsApp-first AI lead management SaaS for Indian SMBs |
+
+## Activity
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=rakeshsharma2006&bg_color=0d1117&color=A855F7&line=3B82F6&point=C084FC&area=true&area_color=8B5CF6&hide_border=true" width="100%" alt="Activity">
 
 ## Stats
 <p align="center">
