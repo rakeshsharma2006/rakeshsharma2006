@@ -4,7 +4,7 @@
 <img src="https://readme-typing-svg.demolab.com?color=A78BFA&center=true&vCenter=true&width=700&lines=Flutter+apps+for+Android+and+iOS;Node.js+backends+with+MongoDB;React+and+Next.js+web+apps;Open+to+freelance+projects" alt="What I do">
 </p>
 
-<img src="assets/stats.svg" width="100%" alt="By the numbers">
+<img src="assets/stats.svg?v=2" width="100%" alt="By the numbers">
 
 ## About
 - 2nd-year B.Tech, AI and Data Science, JECRC Jaipur
